@@ -19,7 +19,7 @@
 ### 🔮 about me
 
 - 🎓 **cs + finance** @ [university of waterloo](https://uwaterloo.ca/)
-- 🦆 **sponsorship coordinator** @ [hack the north](https://hackthenorth.com/) — canada's largest hackathon, helped raise over **$x,xxx,xxx** with the team!
+<!-- - 🦆 **sponsorship coordinator** @ [hack the north](https://hackthenorth.com/) — canada's largest hackathon, helped raise over **$x,xxx,xxx** with the team! -->
 - 💻 **prev automation developer intern** @ [fsra](https://www.fsrao.ca/)
 - 🏎️ a total **f1 fan** 
 - 🕳️ constantly falling into random technical, financial, and scientific rabbit holes
